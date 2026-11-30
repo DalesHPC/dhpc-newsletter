@@ -17,7 +17,7 @@ No terminal or code knowledge needed. Everything is done from GitHub in your bro
 
 ### Step 2: Add it as a pre-release
 
-1. Go to the [**Add Newsletter** action](https://github.com/joseph-uk/dhpc-newsletter/actions/workflows/add-newsletter.yml)
+1. Go to the [**Add Newsletter** action](https://github.com/daleshpc/dhpc-newsletter/actions/workflows/add-newsletter.yml)
 
 2. Click the **"Run workflow"** button (top right)
    <img width="2333" height="1250" alt="image" src="https://github.com/user-attachments/assets/fa0eda8d-2e60-4ace-be2b-64887bc40ebc" />
@@ -36,7 +36,7 @@ The newsletter will be added as a **pre-release** (password-protected) so you ca
 
 Once you're happy with the pre-release:
 
-1. Go to the [**Publish Newsletter** action](https://github.com/joseph-uk/dhpc-newsletter/actions/workflows/publish-newsletter.yml)
+1. Go to the [**Publish Newsletter** action](https://github.com/daleshpc/dhpc-newsletter/actions/workflows/publish-newsletter.yml)
 2. Click **"Run workflow"**
 3. Click **"Run workflow"** again to confirm
 
@@ -46,7 +46,7 @@ That's it — the latest pre-release is promoted to published and the site is re
 
 If you edit a Google Doc **after** it has been published, the website's live view picks up your changes automatically, but the saved copy stored in the repository stays on the old version until you refresh it. To update the saved copy and redeploy:
 
-1. Go to the [**Republish Newsletter** action](https://github.com/joseph-uk/dhpc-newsletter/actions/workflows/republish-newsletter.yml)
+1. Go to the [**Republish Newsletter** action](https://github.com/daleshpc/dhpc-newsletter/actions/workflows/republish-newsletter.yml)
 2. Click **"Run workflow"**
 3. Optionally type the slug to refresh (e.g. `2026-06`). **Leave it empty** to refresh the most recently published newsletter
 4. Click **"Run workflow"** again to confirm
@@ -61,7 +61,7 @@ After running either action, the site won't update immediately — a separate **
 
 To check progress:
 
-1. Go to the [**Actions** tab](https://github.com/joseph-uk/dhpc-newsletter/actions)
+1. Go to the [**Actions** tab](https://github.com/daleshpc/dhpc-newsletter/actions)
 2. You'll see your workflow run (e.g. "Add Newsletter" or "Publish Newsletter") at the top
 3. Click on it — you'll see two jobs: the action itself and **deploy**
 4. When both show green ticks, the site is live
@@ -108,7 +108,7 @@ GitHub Actions auto-deploys to GitHub Pages on every push to `main`. The pipelin
 4. Builds for production (`npm run build`)
 5. Deploys `dist/` to GitHub Pages
 
-The [official Skywords page](https://www.dhpc.org.uk/skywords/) on the DHPC website embeds this [GitHub Pages deployment](https://joseph-uk.github.io/dhpc-newsletter/) via iframe.
+The [official Skywords page](https://www.dhpc.org.uk/skywords/) on the DHPC website embeds this [GitHub Pages deployment](https://daleshpc.github.io/dhpc-newsletter/) via iframe.
 
 ### URL format
 
