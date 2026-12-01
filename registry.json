@@ -265,6 +265,13 @@
       "docUrl": "https://docs.google.com/document/d/e/2PACX-1vQ48nU_ANqgJ0t-DLSYTRAt84AHWxq7B8gist8TPwd_WHCz8EO70LKLWFmWMbt_qp9ym1mftooISVAn/pub",
       "status": "published",
       "contentHash": "4bfc241feb59b1ea36f8a02d6986a1cfc048f432a8051a69a95f09a0583df890"
+    },
+    {
+      "slug": "2026-12",
+      "title": "December 2026",
+      "docUrl": "https://docs.google.com/document/d/e/2PACX-1vQf2Nup42pBPrnWQFZ6zCXhpY4wQ9UkmdV470nhLzlMdwQ0bm9Ywt8RH_1T8PKsnF9NxKuDl1CUu3xj/pub",
+      "status": "pre-release",
+      "contentHash": "e0f3875c49ea15b38ac3b386434d25e453ad957092818777052e9be3ec085257"
     }
   ]
 }
